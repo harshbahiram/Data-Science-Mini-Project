@@ -1,0 +1,21 @@
+Issue,Action,Reason,Affected Records
+Exact duplicate records,Removed duplicates,Prevent repeated observations,0
+Inconsistent formatting in name,Removed surrounding whitespace,Maintain consistent text formatting,238
+Inconsistent formatting in host_name,Removed surrounding whitespace,Maintain consistent text formatting,0
+Inconsistent formatting in neighbourhood_group,Removed surrounding whitespace,Maintain consistent text formatting,0
+Inconsistent formatting in neighbourhood,Removed surrounding whitespace,Maintain consistent text formatting,0
+Inconsistent formatting in room_type,Removed surrounding whitespace,Maintain consistent text formatting,0
+Missing listing names,Replaced with Unknown Listing,Retain listings without inventing names,16
+Missing host names,Replaced with Unknown Host,Retain records without inventing host identities,21
+Missing monthly reviews for listings with zero reviews,Replaced with zero,Represent listings with no recorded reviews,10052
+Review dates stored as text,Converted to datetime,Support temporal analysis,38843
+Unparseable review dates,Converted to NaT,Avoid retaining invalid date values,0
+Non-positive price,Excluded affected records,Maintain domain validity and analysis suitability,11
+Non-positive minimum nights,Excluded affected records,Maintain domain validity and analysis suitability,0
+Negative review count,Excluded affected records,Maintain domain validity and analysis suitability,0
+Negative monthly reviews,Excluded affected records,Maintain domain validity and analysis suitability,0
+Invalid availability,Excluded affected records,Maintain domain validity and analysis suitability,0
+Invalid host listings count,Excluded affected records,Maintain domain validity and analysis suitability,0
+Invalid latitude,Excluded affected records,Maintain domain validity and analysis suitability,0
+Invalid longitude,Excluded affected records,Maintain domain validity and analysis suitability,0
+Potential price outliers,Retained without modification,Extreme prices may represent genuine listings,2972

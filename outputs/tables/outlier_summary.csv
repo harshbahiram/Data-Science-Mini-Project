@@ -1,0 +1,7 @@
+Column,Q1,Q3,IQR,Lower Bound,Upper Bound,Outlier Count,Outlier Percentage
+price,69.0,175.0,106.0,-90.0,334.0,2972,6.08
+minimum_nights,1.0,5.0,4.0,-5.0,11.0,6607,13.51
+number_of_reviews,1.0,24.0,23.0,-33.5,58.5,6021,12.31
+reviews_per_month,0.19,2.02,1.83,-2.555,4.765000000000001,1793,4.62
+calculated_host_listings_count,1.0,2.0,1.0,-0.5,3.5,7081,14.48
+availability_365,0.0,227.0,227.0,-340.5,567.5,0,0.0

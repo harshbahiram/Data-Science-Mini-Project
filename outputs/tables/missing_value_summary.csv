@@ -1,0 +1,17 @@
+,Data Type,Missing Count,Missing Percentage
+last_review,str,10052,20.56
+reviews_per_month,float64,10052,20.56
+host_name,str,21,0.04
+name,str,16,0.03
+neighbourhood_group,str,0,0.0
+neighbourhood,str,0,0.0
+id,int64,0,0.0
+host_id,int64,0,0.0
+longitude,float64,0,0.0
+latitude,float64,0,0.0
+room_type,str,0,0.0
+price,int64,0,0.0
+number_of_reviews,int64,0,0.0
+minimum_nights,int64,0,0.0
+calculated_host_listings_count,int64,0,0.0
+availability_365,int64,0,0.0

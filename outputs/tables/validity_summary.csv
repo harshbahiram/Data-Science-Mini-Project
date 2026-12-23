@@ -1,0 +1,9 @@
+Domain Rule,Violation Count,Percentage
+Non-positive price,11,0.02
+Non-positive minimum nights,0,0.0
+Negative review count,0,0.0
+Negative reviews per month,0,0.0
+Invalid host listings count,0,0.0
+Invalid availability,0,0.0
+Invalid latitude,0,0.0
+Invalid longitude,0,0.0
