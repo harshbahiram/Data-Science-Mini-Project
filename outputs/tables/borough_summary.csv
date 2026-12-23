@@ -1,0 +1,6 @@
+neighbourhood_group,total_listings,unique_hosts,average_price,median_price,average_reviews,average_availability
+Manhattan,21660,16577,196.88,150.0,20.99,111.98
+Brooklyn,20095,15965,124.44,90.0,24.2,100.22
+Queens,5666,3983,99.52,75.0,27.7,144.45
+Bronx,1090,789,87.58,65.0,25.98,165.79
+Staten Island,373,256,114.81,75.0,30.94,199.68
