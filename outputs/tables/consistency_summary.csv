@@ -1,0 +1,5 @@
+Consistency Rule,Violation Count
+Zero reviews but review date exists,0
+Positive reviews but review date missing,0
+Zero reviews but monthly reviews recorded,0
+Positive reviews but monthly reviews missing,0

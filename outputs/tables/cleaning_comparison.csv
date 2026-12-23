@@ -1,0 +1,7 @@
+Metric,Before Cleaning,After Cleaning
+Total Records,48895,48884
+Total Columns,16,16
+Missing Values,20141,10051
+Duplicate Rows,0,0
+Duplicate Listing IDs,0,0
+Non-positive Prices,11,0
